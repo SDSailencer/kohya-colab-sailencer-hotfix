@@ -4,7 +4,7 @@ Credits goes to [hollowstrawberry](https://github.com/hollowstrawberry/kohya-col
 
 Accessible Google Colab notebooks for Stable Diffusion Lora training, based on the work of [kohya-ss](https://github.com/kohya-ss/sd-scripts) and [Linaqruf](https://github.com/Linaqruf/kohya-trainer).
 
-You can reach me out in [Linktree]([https://discord.com/invite/hGHnfda](https://linktr.ee/sailencer) (NSFW warning)
+You can reach me out in [Linktree](https://linktr.ee/sailencer) (NSFW warning)
 
 [Dataset Maker Colab](https://colab.research.google.com/drive/1e31XmEenhliosQkNJ-0vvpgFvCT1t1NA?usp=drive_link)
 [XL Lora Trainer colab](https://colab.research.google.com/drive/1vTCdWes7obbh7d5xZr0NKnT5S1LYvS9t?usp=drive_link)
