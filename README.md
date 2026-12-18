@@ -1,19 +1,13 @@
 # Kohya Colabs
 
+Credits goes to [hollowstrawberry](https://github.com/hollowstrawberry/kohya-colab/commits?author=hollowstrawberry)
+
 Accessible Google Colab notebooks for Stable Diffusion Lora training, based on the work of [kohya-ss](https://github.com/kohya-ss/sd-scripts) and [Linaqruf](https://github.com/Linaqruf/kohya-trainer).
 
-If you need support I now have a public [Discord server](https://discord.com/invite/hGHnfda)
+You can reach me out in [Linktree]([https://discord.com/invite/hGHnfda](https://linktr.ee/sailencer) (NSFW warning)
 
-You can support me on [Buy me a coffee](https://buymeacoffee.com/holostrawberry)
-
-| |🇬🇧 English|🇪🇸 Spanish|
-|:--|:-:|:-:|
-| 📊 **Dataset Maker** | [![Open in Colab](https://raw.githubusercontent.com/hollowstrawberry/kohya-colab/main/assets/colab-badge.svg)](https://colab.research.google.com/github/hollowstrawberry/kohya-colab/blob/main/Dataset_Maker.ipynb) | [![Abrir en Colab](https://raw.githubusercontent.com/hollowstrawberry/kohya-colab/main/assets/colab-badge-spanish.svg)](https://colab.research.google.com/github/hollowstrawberry/kohya-colab/blob/main/Spanish_Dataset_Maker.ipynb) |
-| ⭐ **Lora Trainer** | [![Open in Colab](https://raw.githubusercontent.com/hollowstrawberry/kohya-colab/main/assets/colab-badge.svg)](https://colab.research.google.com/github/hollowstrawberry/kohya-colab/blob/main/Lora_Trainer.ipynb) | [![Abrir en Colab](https://raw.githubusercontent.com/hollowstrawberry/kohya-colab/main/assets/colab-badge-spanish.svg)](https://colab.research.google.com/github/hollowstrawberry/kohya-colab/blob/main/Spanish_Lora_Trainer.ipynb) |
-| 🌟 **XL Lora Trainer** | [![Open in Colab](https://raw.githubusercontent.com/hollowstrawberry/kohya-colab/main/assets/colab-badge.svg)](https://colab.research.google.com/github/hollowstrawberry/kohya-colab/blob/main/Lora_Trainer_XL.ipynb) | - |
-| 🌟 **Legacy XL Trainer** | [![Open in Colab](https://raw.githubusercontent.com/hollowstrawberry/kohya-colab/main/assets/colab-badge.svg)](https://colab.research.google.com/github/hollowstrawberry/kohya-colab/blob/main/Lora_Trainer_XL_Legacy.ipynb) | - |
-| **Lora making Guide** | [Click Here](https://civitai.com/models/22530) | - |
-| **Stable Diffusion guide** | [Click Here](https://huggingface.co/hollowstrawberry/stable-diffusion-guide/blob/main/README.md#index) | [Click Aquí](https://huggingface.co/hollowstrawberry/stable-diffusion-guide/blob/main/spanish.md#index) |
+[Dataset Maker Colab](https://colab.research.google.com/drive/1e31XmEenhliosQkNJ-0vvpgFvCT1t1NA?usp=drive_link)
+[XL Lora Trainer colab](https://colab.research.google.com/drive/1vTCdWes7obbh7d5xZr0NKnT5S1LYvS9t?usp=drive_link)
 
 ### 📊 Dataset Maker - Features
 
