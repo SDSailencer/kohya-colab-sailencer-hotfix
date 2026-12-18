@@ -7,6 +7,7 @@ Accessible Google Colab notebooks for Stable Diffusion Lora training, based on t
 You can reach me out in [Linktree](https://linktr.ee/sailencer) (NSFW warning)
 
 [Dataset Maker Colab](https://colab.research.google.com/drive/1e31XmEenhliosQkNJ-0vvpgFvCT1t1NA?usp=drive_link)
+
 [XL Lora Trainer colab](https://colab.research.google.com/drive/1vTCdWes7obbh7d5xZr0NKnT5S1LYvS9t?usp=drive_link)
 
 ### 📊 Dataset Maker - Features
